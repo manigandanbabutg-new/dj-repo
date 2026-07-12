@@ -1,0 +1,6 @@
+{
+  "name": "DJ Mixer Console",
+  "description": "A professional, ultra-realistic DJ mixing console with dual interactive decks, custom procedural track synthesis, Web Audio API EQs, filters, FX, performance pads, level meters, and reactive real-time waveforms.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
